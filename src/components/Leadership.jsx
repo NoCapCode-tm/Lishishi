@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import leadershipPortrait from '../assets/images/leadership-portrait.jpg';
+import leadershipPortrait from '../assets/images/leadership-portrait.png';
 import { LEADERSHIP_COPY } from '../data/showroomData';
 import { useSectionReveal, useParallax, useMagnetic } from '../hooks';
 import styles from './Leadership.module.css';
