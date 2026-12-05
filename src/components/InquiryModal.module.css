@@ -1,0 +1,181 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: rgba(17, 17, 17, 0.72);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  overflow-y: auto;
+}
+
+.dialog {
+  width: 100%;
+  max-width: 680px;
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  padding: clamp(1.75rem, 4vw, 3.25rem);
+  border: 1px solid var(--color-hairline-dark);
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--color-hairline-dark);
+  margin-bottom: 1.5rem;
+}
+
+.closeBtn {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--color-hairline-dark);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.closeBtn:hover {
+  background-color: var(--color-obsidian);
+  color: var(--color-white);
+}
+
+.eyebrow {
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-widest);
+  color: var(--color-muted);
+  margin-bottom: 0.65rem;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 1.45rem + 1.4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+.lead {
+  margin-top: 0.75rem;
+  font-size: var(--text-sm);
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.form {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.field span {
+  font-size: 0.625rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--color-hairline-dark);
+  background-color: var(--color-ivory);
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-ink);
+  background-color: var(--color-white);
+}
+
+.submitBtn {
+  margin-top: 0.5rem;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.05rem 1.5rem;
+  background-color: var(--color-obsidian);
+  color: var(--color-white);
+  font-size: var(--text-2xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-wider);
+  transition: background-color 0.25s ease;
+}
+
+.submitBtn:hover {
+  background-color: #292928;
+}
+
+.directStrip {
+  margin-top: 1.5rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--color-hairline-dark);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.phoneAnchor {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.directStrip a:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+}
+
+.successBox {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.directHint {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--color-ink-soft);
+}
+
+.directHint a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

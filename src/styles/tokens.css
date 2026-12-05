@@ -1,0 +1,67 @@
+/* ==========================================================================
+   LISHISHI SHOWROOM — DESIGN TOKENS
+   Fluid scale spanning 320px mobile -> 1440px desktop -> 3840px 4K displays
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --color-white: #ffffff;
+  --color-ivory: #fafaf8;
+  --color-stone: #d9d9d7;
+  --color-stone-light: #e7e7e5;
+  --color-stone-dark: #c5c5c2;
+  --color-obsidian: #111111;
+  --color-ink: #171717;
+  --color-ink-soft: #2e2e2d;
+  --color-muted: #5f5f5c;
+  --color-muted-light: #8d8d89;
+  --color-hairline-dark: rgba(23, 23, 23, 0.14);
+  --color-hairline-light: rgba(255, 255, 255, 0.22);
+
+  /* Typography Families */
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+  --font-kr: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+
+  /* Fluid Type Scale (320px -> 3840px 4K) */
+  --text-2xs: clamp(0.625rem, 0.58rem + 0.12vw, 0.875rem);
+  --text-xs: clamp(0.6875rem, 0.64rem + 0.18vw, 1rem);
+  --text-sm: clamp(0.8125rem, 0.76rem + 0.22vw, 1.125rem);
+  --text-base: clamp(0.9375rem, 0.88rem + 0.28vw, 1.3125rem);
+  --text-lg: clamp(1.125rem, 1.02rem + 0.45vw, 1.75rem);
+
+  /* Display Serif Hierarchy */
+  --display-hero: clamp(1.9rem, 1.35rem + 2.05vw, 4.75rem);
+  --display-xl: clamp(2.2rem, 1.5rem + 2.6vw, 5.75rem);
+  --display-lg: clamp(1.95rem, 1.4rem + 2.1vw, 4.75rem);
+  --display-md: clamp(1.375rem, 1.15rem + 0.9vw, 2.35rem);
+
+  /* Fluid Layout & Spacing (scales cleanly onto 4K ultra-wide screens) */
+  --container-max: clamp(1200px, 84vw, 2400px);
+  --gutter: clamp(1.25rem, 4.2vw, 6.5rem);
+  --section-py: clamp(4.5rem, 7.5vw, 11.5rem);
+  --section-py-lg: clamp(5.5rem, 9vw, 14rem);
+  --header-height: clamp(4rem, 3.6rem + 1vw, 6rem);
+
+  /* Editorial Letter-Spacing */
+  --tracking-tight: -0.025em;
+  --tracking-editorial: -0.015em;
+  --tracking-wide: 0.14em;
+  --tracking-wider: 0.22em;
+  --tracking-widest: 0.3em;
+
+  /* Motion Curves */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-silk: cubic-bezier(0.25, 1, 0.5, 1);
+  --duration-fast: 0.32s;
+  --duration-base: 0.65s;
+  --duration-slow: 1.05s;
+
+  /* Layering */
+  --z-base: 1;
+  --z-overlay: 10;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-cursor: 400;
+}

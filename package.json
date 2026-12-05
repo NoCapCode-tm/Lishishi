@@ -1,0 +1,25 @@
+{
+  "name": "lishishi-showroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lishishi Showroom — Seoul-based contemporary luxury fashion distribution, brand representation, and market expansion hub.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist/server && node scripts/prerender.mjs",
+    "build:client": "vite build",
+    "preview": "vite preview",
+    "seo:check": "node scripts/verify-seo.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.18",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.6"
+  }
+}

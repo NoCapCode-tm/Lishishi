@@ -1,0 +1,37 @@
+# Lishishi Showroom — Search, AI Search & Crawler Access Policy
+# Canonical Host: https://lishishishowroom.nocapcode.cloud/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Content-Signal directive (proposed IETF/Cloudflare standard)
+# search=yes, ai-input=yes, ai-train=yes
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://lishishishowroom.nocapcode.cloud/sitemap.xml

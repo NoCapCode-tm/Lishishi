@@ -1,0 +1,207 @@
+.showcase {
+  position: relative;
+  min-height: clamp(540px, 76vh, 980px);
+  display: flex;
+  align-items: stretch;
+  color: var(--color-white);
+  background-color: #2f2a24;
+  overflow: hidden;
+}
+
+.mediaLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.backdropImage {
+  width: 100%;
+  height: 114%;
+  object-fit: cover;
+  object-position: center 22%;
+  will-change: transform;
+  transition: opacity 0.55s ease;
+}
+
+.gradientOverlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to top,
+      rgba(16, 15, 13, 0.78) 0%,
+      rgba(16, 15, 13, 0.25) 45%,
+      rgba(16, 15, 13, 0.35) 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(16, 15, 13, 0.65) 0%,
+      rgba(16, 15, 13, 0.14) 58%,
+      rgba(16, 15, 13, 0.3) 100%
+    );
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  padding-block: clamp(2.25rem, 4vw, 4.5rem);
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.topRule {
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-hairline-light);
+  margin-top: 1rem;
+}
+
+.bottomLayout {
+  margin-top: auto;
+  padding-top: clamp(6rem, 16vh, 14rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.storyColumn {
+  max-width: 560px;
+}
+
+.season {
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.85rem, 2rem + 3.4vw, 7rem);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-white);
+}
+
+.summary {
+  margin-top: clamp(1.25rem, 2vw, 2rem);
+  font-size: var(--text-sm);
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 46ch;
+}
+
+.dossierLink {
+  margin-top: 1.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+  font-size: var(--text-2xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-white);
+  transition: border-color 0.25s ease;
+}
+
+.dossierLink:hover {
+  border-color: var(--color-white);
+}
+
+.dossierLink:hover .arrow {
+  transform: translateX(5px);
+}
+
+.arrow {
+  transition: transform 0.3s var(--ease-editorial);
+}
+
+.controlsColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.dotsRow {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.indexPill {
+  padding: 0.35rem 0.6rem;
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-wider);
+  color: rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.activePill,
+.indexPill:hover {
+  color: var(--color-white);
+  border-bottom-color: var(--color-white);
+}
+
+.arrowsRow {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.navBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-widest);
+  color: rgba(255, 255, 255, 0.78);
+  padding: 0.4rem 0;
+  transition: color 0.25s ease;
+}
+
+.navBtn:hover {
+  color: var(--color-white);
+}
+
+@media (max-width: 768px) {
+  .showcase {
+    min-height: 580px;
+  }
+
+  .bottomLayout {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 8rem;
+  }
+
+  .controlsColumn {
+    align-items: flex-start;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+  }
+}

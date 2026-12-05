@@ -1,0 +1,116 @@
+.gateway {
+  background-color: var(--color-white);
+  padding-block: var(--section-py-lg);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2.75rem, 6.5vw, 8.5rem);
+  align-items: center;
+}
+
+.mediaColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.imageFrame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-stone-light);
+}
+
+.image {
+  width: 100%;
+  height: 112%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+.caption {
+  font-family: var(--font-sans);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.copyColumn {
+  max-width: 560px;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: clamp(1rem, 1.8vw, 1.75rem);
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: var(--display-xl);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-ink);
+  margin-bottom: clamp(1.5rem, 2.5vw, 2.5rem);
+}
+
+.lead {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-ink-soft);
+  margin-bottom: 1.15rem;
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--color-muted);
+}
+
+.ctaWrap {
+  margin-top: clamp(2rem, 3vw, 3rem);
+}
+
+.linkCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--color-ink);
+  font-size: var(--text-2xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-ink);
+  transition: opacity 0.25s ease;
+}
+
+.linkCta:hover .arrow {
+  transform: translateX(5px);
+}
+
+.arrow {
+  transition: transform 0.32s var(--ease-editorial);
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .copyColumn {
+    max-width: 100%;
+  }
+}

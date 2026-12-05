@@ -1,0 +1,68 @@
+name: Deploy Lishishi Showroom to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  SITE_URL: https://lishishishowroom.nocapcode.cloud
+  CNAME_DOMAIN: lishishishowroom.nocapcode.cloud
+
+jobs:
+  build-and-verify-seo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production client and SSR prerendered HTML
+        run: npm run build
+
+      - name: Ensure CNAME for custom domain
+        run: |
+          printf '%s\n' "${{ env.CNAME_DOMAIN }}" > dist/CNAME
+          cp public/robots.txt dist/robots.txt
+          cp public/sitemap.xml dist/sitemap.xml
+          cp public/llms.txt dist/llms.txt
+
+      - name: Verify SEO, Structured Data (Schema.org JSON-LD), and CNAME
+        run: npm run seo:check
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build-and-verify-seo
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
