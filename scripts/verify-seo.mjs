@@ -31,7 +31,7 @@ async function verifySeo() {
     'Meta description missing or too short (<70 chars).'
   );
   assert(
-    /<link[^>]+rel=["']canonical["'][^>]+href=["']https:\/\/lishishishowroom\.nocapcode\.cloud\/["']/i.test(
+    /<link[^>]+rel=["']canonical["'][^>]+href=["']https:\/\/lishishishowroom\.com\/["']/i.test(
       html
     ),
     'Canonical link does not point to https://lishishishowroom.com/.'
