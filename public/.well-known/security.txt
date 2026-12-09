@@ -1,5 +1,5 @@
 Contact: tel:+82-10-4362-5038
 Contact: https://www.linkedin.com/company/lishishi-showroom/
-Canonical: https://lishishishowroom.nocapcode.cloud/.well-known/security.txt
+Canonical: https://lishishishowroom.com/.well-known/security.txt
 Preferred-Languages: en, ko
 Expires: 2027-12-31T23:59:59.000Z

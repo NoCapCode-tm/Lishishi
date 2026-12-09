@@ -6,7 +6,7 @@
 Lishishi Showroom operates at the strategic intersection of the South Korean and international fashion sectors. Founded in 2025 and headquartered in Seoul, the showroom serves as a premier gateway for global market expansion, managing a curated portfolio of contemporary luxury brands across South Korea and East Asia.
 
 ## Key Facts
-- **Canonical URL:** https://lishishishowroom.nocapcode.cloud/
+- **Canonical URL:** https://lishishishowroom.com/
 - **Official Brand Domain:** https://www.lishishishowroom.com
 - **Headquarters:** Seoul, South Korea
 - **Industry:** Retail Apparel and Fashion
@@ -24,8 +24,8 @@ Lishishi Showroom operates at the strategic intersection of the South Korean and
 - **Featured Maison Portfolio:** Maison Viure (Spring/Summer contemporary resort luxury showcase).
 
 ## Sections
-- [Home & Overview](https://lishishishowroom.nocapcode.cloud/#overview): Strategic gateway connecting global luxury labels with South Korea's luxury retail market.
-- [Capabilities](https://lishishishowroom.nocapcode.cloud/#capabilities): Brand representation, wholesale distribution, and market expansion services.
-- [Featured Maison](https://lishishishowroom.nocapcode.cloud/#portfolio): Curated designer showcase spotlighting Maison Viure.
-- [Leadership](https://lishishishowroom.nocapcode.cloud/#leadership): Founder profile and luxury industry expertise led by Haie Jung Yoon.
-- [Private Inquiries](https://lishishishowroom.nocapcode.cloud/#contact): Partnership consultations and Seoul showroom booking.
+- [Home & Overview](https://lishishishowroom.com/#overview): Strategic gateway connecting global luxury labels with South Korea's luxury retail market.
+- [Capabilities](https://lishishishowroom.com/#capabilities): Brand representation, wholesale distribution, and market expansion services.
+- [Featured Maison](https://lishishishowroom.com/#portfolio): Curated designer showcase spotlighting Maison Viure.
+- [Leadership](https://lishishishowroom.com/#leadership): Founder profile and luxury industry expertise led by Haie Jung Yoon.
+- [Private Inquiries](https://lishishishowroom.com/#contact): Partnership consultations and Seoul showroom booking.

@@ -20,8 +20,8 @@ async function verifySeo() {
 
   // 1. CNAME verification
   assert(
-    cname === 'lishishishowroom.nocapcode.cloud',
-    `Expected CNAME "lishishishowroom.nocapcode.cloud", got "${cname}"`
+    cname === 'lishishishowroom.com',
+    `Expected CNAME "lishishishowroom.com", got "${cname}"`
   );
 
   // 2. Head & Meta checks
@@ -34,7 +34,7 @@ async function verifySeo() {
     /<link[^>]+rel=["']canonical["'][^>]+href=["']https:\/\/lishishishowroom\.nocapcode\.cloud\/["']/i.test(
       html
     ),
-    'Canonical link does not point to https://lishishishowroom.nocapcode.cloud/.'
+    'Canonical link does not point to https://lishishishowroom.com/.'
   );
   assert(/property=["']og:title["']/i.test(html), 'Missing og:title metadata.');
   assert(/property=["']og:image["']/i.test(html), 'Missing og:image metadata.');
@@ -85,8 +85,8 @@ async function verifySeo() {
   }
 
   // 5. Crawl & discovery files check
-  assert(robots.includes('Sitemap: https://lishishishowroom.nocapcode.cloud/sitemap.xml'), 'robots.txt missing Sitemap.');
-  assert(sitemap.includes('https://lishishishowroom.nocapcode.cloud/'), 'sitemap.xml missing canonical loc.');
+  assert(robots.includes('Sitemap: https://lishishishowroom.com/sitemap.xml'), 'robots.txt missing Sitemap.');
+  assert(sitemap.includes('https://lishishishowroom.com/'), 'sitemap.xml missing canonical loc.');
   assert(llms.includes('Lishishi Showroom'), 'llms.txt missing brand overview.');
 
   console.log('SEO, Schema.org JSON-LD (@graph), SSR parity, and CNAME verification passed.');

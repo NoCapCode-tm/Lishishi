@@ -1,5 +1,5 @@
 # Lishishi Showroom — Search, AI Search & Crawler Access Policy
-# Canonical Host: https://lishishishowroom.nocapcode.cloud/
+# Canonical Host: https://lishishishowroom.com/
 
 User-agent: Googlebot
 Allow: /

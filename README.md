@@ -49,7 +49,7 @@ By seamlessly bridging the creative dynamism of independent global labels with s
 ## Official Profiles & Sharing Links
 
 - **Company Website:** https://www.lishishishowroom.com
-- **GitHub Pages Custom Domain:** https://lishishishowroom.nocapcode.cloud
+- **GitHub Pages Custom Domain:** https://lishishishowroom.com
 - **LinkedIn (Company):** https://www.linkedin.com/company/lishishi-showroom/
 - **Instagram:** https://www.instagram.com/lishishishowroom/
 - **LinkedIn (Founder — Haie Jung Yoon):** https://www.linkedin.com/in/haie-jung-yoon-451798151/
@@ -64,7 +64,7 @@ Automated deployment to GitHub Pages is configured in [`.github/workflows/deploy
 
 1. Installs dependencies (`npm ci`) on push to `main`.
 2. Builds both the Vite client bundle and SSR prerendered HTML (`npm run build`).
-3. Writes `lishishishowroom.nocapcode.cloud` to `dist/CNAME` alongside [`public/CNAME`](public/CNAME).
+3. Writes `lishishishowroom.com` to `dist/CNAME` alongside [`public/CNAME`](public/CNAME).
 4. Runs automated post-build SEO & Schema verification (`npm run seo:check` via [`scripts/verify-seo.mjs`](scripts/verify-seo.mjs)) checking `<title>`, meta descriptions, canonical tags, Open Graph tags, JSON-LD `@graph` validity, prerendered `<main>` content, and social link parity.
 5. Publishes the verified artifact to GitHub Pages.
 
