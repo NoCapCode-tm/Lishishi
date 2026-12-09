@@ -16,8 +16,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  SITE_URL: https://lishishishowroom.nocapcode.cloud
-  CNAME_DOMAIN: lishishishowroom.nocapcode.cloud
+  SITE_URL: https://lishishishowroom.com
+  CNAME_DOMAIN: lishishishowroom.com
 
 jobs:
   build-and-verify-seo:
