@@ -34,4 +34,4 @@ User-agent: *
 Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
-Sitemap: https://lishishishowroom.nocapcode.cloud/sitemap.xml
+Sitemap: https://lishishishowroom.com/sitemap.xml
