@@ -2,7 +2,6 @@
 
 > Connecting Global Fashion Brands with South Korea’s Luxury Market.
 
-**Live Custom Domain:** [`lishishishowroom.nocapcode.cloud`](https://lishishishowroom.nocapcode.cloud/)  
 **Official Brand Website:** [`www.lishishishowroom.com`](https://www.lishishishowroom.com)
 
 ---
